@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Medicine Search App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Medicine Information Search</h1>
+
+    <input id="searchInput" type="text" placeholder="Search for a medicine...">
+    <button onclick="searchDrug()">Search</button>
+
+    <select id="filterType">
+        <option value="">All</option>
+        <option value="prescription">Prescription</option>
+        <option value="otc">Over The Counter</option>
+    </select>
+
+    <div id="results"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
